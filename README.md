@@ -9,3 +9,4 @@ any of my fandoms we can talk about it
 (espically dandysworld…) but it’s ok if you don’t know any of these or only 1
 please be my friend😭
 (will add new stuff later idk can’t think)
+hi ok so i guess no one reads these wow
